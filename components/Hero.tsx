@@ -73,6 +73,12 @@ export default function Hero() {
                 View My Work
               </a>
               <a
+                href="/resume"
+                className="bg-slate-900 text-white px-6 py-3 rounded-lg font-medium hover:bg-slate-700 transition-colors"
+              >
+                View Resume
+              </a>
+              <a
                 href="#contact"
                 className="border border-slate-300 text-slate-700 px-6 py-3 rounded-lg font-medium hover:border-blue-500 hover:text-blue-600 transition-colors"
               >
